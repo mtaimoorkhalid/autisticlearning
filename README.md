@@ -19,3 +19,7 @@ To serve the production build:
 npm run build
 npm start        # http://localhost:3000
 ```
+
+## License
+
+All rights reserved. You can read the code, but if you want to use any of it, please ask me first and give me credit. See [LICENSE](LICENSE).
