@@ -1,6 +1,6 @@
 import { useEffect, useState, useRef } from 'react';
 import { motion, useScroll, useTransform, useMotionValue, AnimatePresence } from 'framer-motion';
-import { ArrowDown, Zap, Brain, MessageCircle, Heart, Users, Smartphone, ArrowRight, Shield, Lock, FileWarning } from 'lucide-react';
+import { ArrowDown, Zap, Brain, MessageCircle, Heart, Users, Smartphone, ArrowRight, Shield, FileWarning } from 'lucide-react';
 
 import Navbar from './components/Navbar';
 
@@ -346,29 +346,13 @@ const SafeguardingSection = () => {
 
           <div className="border border-gray-800 p-8 bg-black/50 hover:border-[#4ebaba] transition-colors">
             <div className="flex items-center gap-4 mb-6 text-[#4ebaba]">
-              <Lock size={24} className="md:w-8 md:h-8" />
-              <h3 className="text-lg md:text-xl font-bold tracking-widest">PROTOCOL_02</h3>
-            </div>
-            <p className="leading-loose">
-              Data stored in <RedactedText>air-gapped servers</RedactedText>. 
-              <RedactedText>AES-256 military-grade</RedactedText> encryption.
-            </p>
-          </div>
-
-          <div className="border border-gray-800 p-8 bg-black/50 hover:border-[#4ebaba] transition-colors">
-            <div className="flex items-center gap-4 mb-6 text-[#4ebaba]">
               <FileWarning size={24} className="md:w-8 md:h-8" />
-              <h3 className="text-lg md:text-xl font-bold tracking-widest">PROTOCOL_03</h3>
+              <h3 className="text-lg md:text-xl font-bold tracking-widest">PROTOCOL_02</h3>
             </div>
             <p className="leading-loose">
               Breach results in <RedactedText>termination</RedactedText>. 
               Asset safety is <RedactedText>paramount</RedactedText>.
             </p>
-          </div>
-
-          <div className="border border-gray-800 p-8 flex flex-col justify-center items-center text-center opacity-50">
-            <div className="text-4xl md:text-6xl font-bold text-white mb-2">100%</div>
-            <div className="text-xs md:text-sm tracking-[0.5em] uppercase">Incident Free</div>
           </div>
         </div>
       </div>
